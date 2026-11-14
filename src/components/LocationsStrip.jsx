@@ -40,8 +40,8 @@ const locations = [
   {
     city: 'Kakinada',
     tag: 'Branch',
-    address: 'ADB Road, Near Achampet Junction,\nPanasapadu, Kakinada – 533005',
-    mapLink: 'https://maps.google.com/?q=ADB+Rd,+Panasapadu,+Kakinada,+Andhra+Pradesh+533005',
+    address: 'H.O Kakinada, #13-1-157/1, 3rd Floor, NVR Complex,\nOpp. Apollo Hospital, Surya Rao Peta, Kakinada – 533001',
+    mapLink: 'https://maps.google.com/?q=NVR+Complex,+Opp+Apollo+Hospital,+Surya+Rao+Peta,+Kakinada,+Andhra+Pradesh+533001',
     color: 'orange',
   },
 ];

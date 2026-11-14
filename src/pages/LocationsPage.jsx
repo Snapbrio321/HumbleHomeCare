@@ -78,13 +78,13 @@ const offices = [
     id: 6,
     city: 'Kakinada',
     label: 'Branch Office',
-    address: 'ADB Road, Near Achampet Junction,\nPanasapadu, Kakinada,\nAndhra Pradesh – 533005',
+    address: 'H.O Kakinada, #13-1-157/1, 3rd Floor,\nNVR Complex, Opp. Apollo Hospital,\nSurya Rao Peta, Kakinada,\nAndhra Pradesh – 533001',
     phone1: '9666 566 846',
     phone2: '9666 566 881',
     email: 'jillepalliab@gmail.com',
     hours: 'Mon – Sun: 24 / 7 Available',
-    mapLink: 'https://maps.google.com/?q=ADB+Rd,+near+Achampet+Junction,+Panasapadu,+Kakinada,+Andhra+Pradesh+533005',
-    mapSrc: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3812.0!2d82.2380!3d16.9640!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a382b2b2b2b2b2c%3A0x0!2sPanasapadu%2C%20Kakinada%2C%20Andhra%20Pradesh!5e0!3m2!1sen!2sin!4v1700000000006!5m2!1sen!2sin',
+    mapLink: 'https://maps.google.com/?q=NVR+Complex,+Opp+Apollo+Hospital,+Surya+Rao+Peta,+Kakinada,+Andhra+Pradesh+533001',
+    mapSrc: 'https://maps.google.com/maps?q=NVR+Complex,+Opp+Apollo+Hospital,+Surya+Rao+Peta,+Kakinada,+Andhra+Pradesh+533001&output=embed',
     color: 'orange',
     tag: '',
   },
@@ -212,7 +212,7 @@ export default function LocationsPage() {
   return (
     <main className="loc-page">
       <SEO
-        title="Our Locations � Home Healthcare Offices in Visakhapatnam, Vijayawada, Rajamahendravaram"
+        title="Our Locations � Home Healthcare Offices in Visakhapatnam, Vijayawada, Rajamahendravaram"
         description="Visit Humble Health Care Services offices in Visakhapatnam (HQ), Vijayawada, Rajamahendravaram, Vizianagaram, Khammam and Kakinada. Serving patients across Andhra Pradesh and Telangana."
         keywords="home nursing care office Visakhapatnam, home healthcare Vijayawada, home care services Rajamahendravaram, healthcare office Vizianagaram, home nursing Khammam, home care Kakinada, home healthcare locations Andhra Pradesh"
         canonical="/locations"

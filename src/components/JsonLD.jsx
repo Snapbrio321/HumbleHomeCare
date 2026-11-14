@@ -167,10 +167,10 @@ export function BranchLocationsSchema() {
         "name": "Humble Health Care Services – Kakinada",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "ADB Road, Near Achampet Junction, Panasapadu",
+          "streetAddress": "H.O Kakinada, #13-1-157/1, 3rd Floor, NVR Complex, Opp. Apollo Hospital, Surya Rao Peta",
           "addressLocality": "Kakinada",
           "addressRegion": "Andhra Pradesh",
-          "postalCode": "533005",
+          "postalCode": "533001",
           "addressCountry": "IN"
         },
         "telephone": "+919666566846",

@@ -176,16 +176,6 @@ function ChairmanSection() {
         <div ref={ref} className="chairman-grid fade-in">
           {/* Card */}
           <div className="chairman-card">
-            <div className="chairman-photo-wrap">
-              <img
-                src="/chairman.jpg?v=2"
-                alt="Mr. Anand Babu – Chairman, Humble Health Care Services"
-                className="chairman-photo"
-              />
-              <div className="chairman-photo-badge">
-                <span className="chairman-role-badge">Chairman</span>
-              </div>
-            </div>
             <div className="chairman-card-body">
               <div className="chairman-role">Chairman</div>
               <h3 className="chairman-name">Mr. Anand Babu</h3>

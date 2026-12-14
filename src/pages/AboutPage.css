@@ -305,27 +305,9 @@
   margin: 0 auto;
 }
 
-/* Photo */
-.chairman-photo-wrap {
-  position: relative;
-  width: 100%;
-  overflow: hidden;
-}
-
-.chairman-photo {
-  width: 100%;
-  height: auto;
-  max-height: 380px;
-  object-fit: contain;
-  object-position: center;
-  display: block;
-  background: var(--blue-dark);
-  transition: transform 0.4s ease;
-}
-
-.chairman-card:hover .chairman-photo {
-  transform: scale(1.02);
-}
+/* Photo — hidden, name only mode */
+.chairman-photo-wrap { display: none; }
+.chairman-photo      { display: none; }
 
 .chairman-photo-badge {
   position: absolute;
@@ -347,7 +329,7 @@
 }
 
 .chairman-card-body {
-  padding: 1.5rem 1.75rem 2rem;
+  padding: 2.5rem 2rem;
   text-align: center;
 }
 
